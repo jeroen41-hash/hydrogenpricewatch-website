@@ -2,45 +2,45 @@
   "status": "ok",
   "source": "CEGH GreenHydrogen Index \u2014 forward curve",
   "source_url": "https://www.cegh.at/en/greengas/cegh-greenhydrogen-index/",
-  "updated": "2026-12-01T06:10:14Z",
+  "updated": "2026-12-02T06:10:12Z",
   "unit": "\u20ac/kg",
   "note": "Real forward curve for Austrian green hydrogen (RED II non-compliant spot/forward series). Not a prediction for other markets.",
   "points": [
     {
-      "label": "Spot (26-Nov-2026)",
-      "value": 19.55
+      "label": "Spot (1-Dec-2026)",
+      "value": 15.72
     },
     {
       "label": "December 2026",
-      "value": 14.2
+      "value": 14.89
     },
     {
       "label": "January 2027",
-      "value": 14.29
+      "value": 13.9
     },
     {
       "label": "Q1 2027",
-      "value": 12.79
+      "value": 12.35
     },
     {
       "label": "Summer 2027",
-      "value": 7.21
+      "value": 7.24
     },
     {
       "label": "Winter 2027",
-      "value": 8.91
+      "value": 8.87
     },
     {
       "label": "Calendar 2027",
-      "value": 9.05
+      "value": 8.92
     },
     {
       "label": "Calendar 2028",
-      "value": 6.79
+      "value": 6.81
     },
     {
       "label": "Calendar 2029",
-      "value": 5.95
+      "value": 5.94
     }
   ]
 }
