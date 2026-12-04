@@ -2,8 +2,8 @@
   "status": "ok",
   "source": "CEGH GreenHydrogen Index",
   "source_url": "https://www.cegh.at/en/greengas/cegh-greenhydrogen-index/",
-  "publication_date": "2026-12-01",
-  "updated": "2026-12-03T06:10:12Z",
+  "publication_date": "2026-12-03",
+  "updated": "2026-12-04T06:10:11Z",
   "unit_basis": "EUR/MWh, High Heating Value (HHV)",
   "conversion": {
     "kwh_per_kg_hhv": 39.4,
@@ -12,69 +12,69 @@
   "ppa100": {
     "label": "GreenHydrogen Index \u2014 PPA 100% (RED II / Delegated Act compliant)",
     "delivery_period": "10-Year PPA Pay-as-Produced",
-    "eur_per_mwh": 169.92,
-    "eur_per_kg": 6.69
+    "eur_per_mwh": 168.838,
+    "eur_per_kg": 6.65
   },
   "ppa40": {
     "label": "GreenHydrogen PPA 40 Index (not compliant)",
     "delivery_period": "10-Year Pay-as-Produced",
-    "eur_per_mwh": 175.12,
-    "eur_per_kg": 6.9
+    "eur_per_mwh": 176.315,
+    "eur_per_kg": 6.95
   },
   "spot": {
     "label": "GreenHydrogen Spot Index (not compliant)",
-    "delivery_period": "1-Dec-2026",
-    "eur_per_mwh": 398.926,
-    "eur_per_kg": 15.72
+    "delivery_period": "3-Dec-2026",
+    "eur_per_mwh": 820.524,
+    "eur_per_kg": 32.33
   },
   "forward": [
     {
-      "delivery_period": "December 2026",
+      "delivery_period": "January 2027",
       "maturity": "Month +1",
-      "eur_per_mwh": 377.973,
-      "eur_per_kg": 14.89
+      "eur_per_mwh": 368.345,
+      "eur_per_kg": 14.51
     },
     {
-      "delivery_period": "January 2027",
+      "delivery_period": "February 2027",
       "maturity": "Month +2",
-      "eur_per_mwh": 352.707,
-      "eur_per_kg": 13.9
+      "eur_per_mwh": 353.392,
+      "eur_per_kg": 13.92
     },
     {
       "delivery_period": "Q1 2027",
       "maturity": "Quarter +1",
-      "eur_per_mwh": 313.331,
-      "eur_per_kg": 12.35
+      "eur_per_mwh": 323.816,
+      "eur_per_kg": 12.76
     },
     {
       "delivery_period": "Summer 2027",
       "maturity": "Season +1",
-      "eur_per_mwh": 183.66,
-      "eur_per_kg": 7.24
+      "eur_per_mwh": 189.006,
+      "eur_per_kg": 7.45
     },
     {
       "delivery_period": "Winter 2027",
       "maturity": "Season +2",
-      "eur_per_mwh": 225.0,
-      "eur_per_kg": 8.87
+      "eur_per_mwh": 232.73,
+      "eur_per_kg": 9.17
     },
     {
       "delivery_period": "Calendar 2027",
       "maturity": "Calendar +1",
-      "eur_per_mwh": 226.522,
-      "eur_per_kg": 8.92
+      "eur_per_mwh": 234.243,
+      "eur_per_kg": 9.23
     },
     {
       "delivery_period": "Calendar 2028",
       "maturity": "Calendar +2",
-      "eur_per_mwh": 172.786,
-      "eur_per_kg": 6.81
+      "eur_per_mwh": 177.984,
+      "eur_per_kg": 7.01
     },
     {
       "delivery_period": "Calendar 2029",
       "maturity": "Calendar +3",
-      "eur_per_mwh": 150.658,
-      "eur_per_kg": 5.94
+      "eur_per_mwh": 153.704,
+      "eur_per_kg": 6.06
     }
   ]
 }

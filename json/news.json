@@ -1,7 +1,182 @@
 {
   "status": "ok",
-  "updated": "2026-12-03T06:10:09Z",
+  "updated": "2026-12-04T06:10:09Z",
   "items": [
+    {
+      "title": "Innovation Fund awards \u20ac543 million to almost 50 heat and hydrogen projects",
+      "url": "https://hydrogen-central.com/innovation-fund-awards-e543-million-to-almost-50-heat-and-hydrogen-projects/",
+      "source": "Hydrogen Central",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "PowerCell signs SEK 73 million follow-on contract with LH2 Shipping for two additional hydrogen-powered vessels",
+      "url": "https://hydrogen-central.com/powercell-signs-sek-73-million-follow-on-contract-with-lh2-shipping-for-two-additional-hydrogen-powered-vessels/",
+      "source": "Hydrogen Central",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "H2B2 successfully completes the Site Acceptance Tests for the 1 MW facility of Sotacarbo in Sardinia, integrating renewable hydrogen production, compression, storage, and dispensing",
+      "url": "https://hydrogen-central.com/h2b2-successfully-completes-the-site-acceptance-tests-for-the-1-mw-facility-of-sotacarbo-in-sardinia-integrating-renewable-hydrogen-production-compression-storage-and-dispensing/",
+      "source": "Hydrogen Central",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Bloom Energy zooms on report SpaceX to use fuel cells at Texas AI data center",
+      "url": "https://hydrogen-central.com/bloom-energy-zooms-on-report-spacex-to-use-fuel-cells-at-texas-ai-data-center/",
+      "source": "Hydrogen Central",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Beijing Sinohytec Co, Ltd Enters Procurement of Goods Agreement with Sinohytec Hydrogen Energy Group",
+      "url": "https://hydrogen-central.com/beijing-sinohytec-co-ltd-enters-procurement-of-goods-agreement-with-sinohytec-hydrogen-energy-group/",
+      "source": "Hydrogen Central",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Why hydrogen refuelling needn\u2019t take on extra technology risk",
+      "url": "https://hydrogen-central.com/why-hydrogen-refuelling-neednt-take-on-extra-technology-risk/",
+      "source": "Hydrogen Central",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Gen-Hy will be at the Hydrogen Business For Climate Forum",
+      "url": "https://hydrogen-central.com/gen-hy-will-be-at-the-hydrogen-business-for-climate-forum/",
+      "source": "Hydrogen Central",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "USEE attends China Hydrogen Industry Conference and signs co-operation memorandum",
+      "url": "https://hydrogen-central.com/usee-attends-china-hydrogen-industry-conference-and-signs-co-operation-memorandum/",
+      "source": "Hydrogen Central",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "bp and Iberdrola Start Operation of Green Hydrogen Plant at Castell\u00f3n Refinery",
+      "url": "https://hydrogen-central.com/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery/",
+      "source": "Hydrogen Central",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "BASF Advances Carbon Capture Technology With INPEX Hydrogen Project",
+      "url": "https://hydrogen-central.com/basf-advances-carbon-capture-technology-with-inpex-hydrogen-project/",
+      "source": "Hydrogen Central",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Italy's Simplifhy Ships 120kW AEM Electrolyser Equipment to Asia",
+      "url": "https://fuelcellsworks.com/2026/12/02/electrolyzer/italy-s-simplifhy-ships-120kw-aem-electrolyser-equipment-to-asia-after-four-month-build",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Tokyo Lays Out Pipeline Plans as Japan\u2019s Hydrogen Artery Concept Moves to Its Core",
+      "url": "https://fuelcellsworks.com/2026/11/30/h2/tokyo-lays-out-pipeline-plans-as-japan-s-hydrogen-artery-concept-moves-to-its-core",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "VIVIFY Technology Names DNV and Airborne Labs International to Independently Validate Pulsar\u2122 Hydrogen Technology",
+      "url": "https://fuelcellsworks.com/2026/12/03/h2/vivify-technology-names-dnv-and-airborne-labs-international-to-independently-validate-pulsar-hydrogen-technology",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Hyundai Steel Signs MOU with KHNP for CCUS and Clean Hydrogen Technology Cooperation",
+      "url": "https://fuelcellsworks.com/2026/12/02/h2/hyundai-steel-signs-mou-with-khnp-for-ccus-and-clean-hydrogen-technology-cooperation",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Germany to Open Two Hydrogen Refuelling Stations on December 9 to Support 35 Fuel-Cell Buses",
+      "url": "https://fuelcellsworks.com/2026/12/01/electrolyzer/germany-to-open-two-hydrogen-refuelling-stations-on-december-9-to-support-35-fuel-cell-buses",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Dutch \u20ac300m state aid scheme for renewable H2 gets EU approval",
+      "url": "https://hydrogeneurope.eu/dutch-e300m-state-aid-scheme-for-renewable-h2-gets-eu-approval/",
+      "source": "Hydrogen Europe",
+      "category": "Policy",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Hydrogen Producer Hycamite Wins European EIT Venture Award",
+      "url": "https://fuelcellsworks.com/2026/12/03/h2/hydrogen-producer-hycamite-wins-european-eit-venture-award",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Hydrogen Connection: Powering a Green Future in Andalusia",
+      "url": "http://www.hydrogenfuelnews.com/hydrogen-connection-powering-a-green-future-in-andalusia/8577217/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Orica's Hunter Valley Hydrogen Hub: A Leap Forward in Industrial Decarbonization",
+      "url": "http://www.hydrogenfuelnews.com/orica-s-hunter-valley-hydrogen-hub-a-leap-forward-in-industrial-decarbonization/8577215/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "India's Green Hydrogen Initiatives: Targeting a 10% Shift in Refinery Hydrogen Supply",
+      "url": "http://www.hydrogenfuelnews.com/india-s-green-hydrogen-initiatives-targeting-a-10-shift-in-refinery-hydrogen-sup/8577214/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "China\u2019s Fuel-Cell Vehicle Sales Collapse 65% as Hydrogen Truck Market Enters Policy Reset",
+      "url": "https://fuelcellsworks.com/2026/12/01/fuel-cells/china-s-fuel-cell-vehicle-sales-collapse-65-percent-as-hydrogen-truck-market-enters-policy-reset",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Fuel Cell and Hydrogen Energy Association Appoints Andy Marsh as Board Chair",
+      "url": "https://fuelcellsworks.com/2026/12/02/h2/fuel-cell-and-hydrogen-energy-association-appoints-andy-marsh-as-board-chair",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Freiburg Starts Green Hydrogen Production at \u20ac10.5 Million Hub to Fuel 22 Waste Collection Trucks",
+      "url": "https://fuelcellsworks.com/2026/12/01/news/badenova-starts-hydrogen-production-at-eichelbuck-hub-for-freiburg-s-waste-collection-service",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Impact Coatings Explores Collaboration with Major Coating Services Provider for SOFC",
+      "url": "https://fuelcellsworks.com/2026/12/03/fuel-cells/impact-coatings-explores-collaboration-with-major-coating-services-provider-for-sofc",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "EU signs grant agreements with five hydrogen projects",
+      "url": "https://www.pv-magazine.com/2026/12/03/eu-signs-grant-agreements-with-five-hydrogen-projects/",
+      "source": "pv magazine (hydrogen tag)",
+      "category": "Technology",
+      "date": "2026-12-03"
+    },
     {
       "title": "SpaceX's Ambitious AI Data Center Project at Starbase: A Closer Look",
       "url": "http://www.hydrogenfuelnews.com/spacex-s-ambitious-ai-data-center-project-at-starbase-a-closer-look/8577210/",
@@ -17,80 +192,10 @@
       "date": "2026-12-03"
     },
     {
-      "title": "Massey Ferguson MF 6S Tractor Engine Passes Bench Tests After Hydrogen Conversion",
-      "url": "https://fuelcellsworks.com/2026/11/28/h2/massey-ferguson-mf-6s-tractor-engine-passes-bench-tests-after-hydrogen-conversion",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "China's Hydrogen Push Lifts Hyundai Motor's Guangzhou R&D and Production Base",
-      "url": "https://fuelcellsworks.com/2026/11/30/fuel-cells/china-s-hydrogen-push-lifts-hyundai-motor-s-guangzhou-r-and-d-and-production-base",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-02"
-    },
-    {
       "title": "PowerCell signs SEK 73 million follow-on contract with LH2 Shipping for two additional hydrogen-powered vessels",
       "url": "https://hydrogeneurope.eu/powercell-signs-sek-73-million-follow-on-contract-with-lh2-shipping-for-two-additional-hydrogen-powered-vessels/",
       "source": "Hydrogen Europe",
       "category": "Policy",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "South Korea's Hydrogen Vehicle Fleet Nears 50,000",
-      "url": "https://fuelcellsworks.com/2026/12/02/fuel-cells/south-korea-s-hydrogen-vehicle-fleet-nears-50-000",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "BMW CEO Keeps Combustion Engines in Play Beyond 2035 as Hydrogen iX5 Launch Nears",
-      "url": "https://fuelcellsworks.com/2026/12/01/fuel-cells/bmw-ceo-keeps-combustion-engines-in-play-beyond-2035-as-hydrogen-ix5-launch-nears",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Amey and National Highways Trial Hydrogen-Powered Site Energy Solution",
-      "url": "https://fuelcellsworks.com/2026/11/29/electrolyzer/amey-and-national-highways-trial-hydrogen-powered-site-energy-solution",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Creos Says Construction of 17Km Saarland Hydrogen Pipeline Remains on Schedule",
-      "url": "https://fuelcellsworks.com/2026/12/02/h2/creos-says-construction-of-17km-saarland-hydrogen-pipeline-remains-on-schedule",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "PowerCell Signs SEK 73 Million Follow-On Contract with LH2 Shipping for Two Additional Hydrogen-Powered Vessels",
-      "url": "https://fuelcellsworks.com/2026/12/02/clean-energy/powercell-signs-sek-73-million-follow-on-contract-with-lh2-shipping-for-two-additional-hydrogen-powered-vessels",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "SinoHytec Details Procurement Pricing Controls with Cost-Plus Mark-Up Capped at 30%",
-      "url": "https://fuelcellsworks.com/2026/12/02/electrolyzer/sinohytec-details-procurement-pricing-controls-with-cost-plus-mark-up-capped-at-30-percent",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Uniper Tests Pure Hydrogen Storage 1,500 Metres Underground",
-      "url": "https://fuelcellsworks.com/2026/12/01/h2/uniper-tests-pure-hydrogen-storage-1-500-metres-underground",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Deutsche Aircraft and Twelve Announce Strategic Partnership to Advance 100% eFuel Flight",
-      "url": "https://fuelcellsworks.com/2026/12/02/clean-energy/deutsche-aircraft-and-twelve-announce-strategic-partnership-to-advance-100-percent-efuel-flight",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
       "date": "2026-12-02"
     },
     {
@@ -106,111 +211,6 @@
       "source": "Hydrogen Fuel News",
       "category": "Market",
       "date": "2026-12-02"
-    },
-    {
-      "title": "EU Approves \u20ac5.5 Billion Finnish Tax Credit Scheme to Support Hydrogen Use and Industrial Decarbonisation",
-      "url": "https://hydrogeneurope.eu/eu-approves-e5-5-billion-finnish-tax-credit-scheme-to-support-hydrogen-use-and-industrial-decarbonisation/",
-      "source": "Hydrogen Europe",
-      "category": "Policy",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Exploring the Future of Offshore Hydrogen Production: Shenhai Hydrogen Energy No. 1 Departs for Testing",
-      "url": "http://www.hydrogenfuelnews.com/exploring-the-future-of-offshore-hydrogen-production-shenhai-hydrogen-energy-no-/8577201/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "HD Hydrogen Co. Secures Major Investment for Innovative Fuel Cell Projects",
-      "url": "http://www.hydrogenfuelnews.com/hd-hydrogen-co-secures-major-investment-for-innovative-fuel-cell-projects/8577200/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "SAvHAus: Pioneering Sustainable Aviation Technologies Between Germany and Australia",
-      "url": "http://www.hydrogenfuelnews.com/savhaus-pioneering-sustainable-aviation-technologies-between-germany-and-austral/8577195/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Hydrogen trucks in a twin test: HyCET and H2Haul are together on the road for the first time",
-      "url": "https://hydrogen-central.com/hydrogen-trucks-in-a-twin-test-hycet-and-h2haul-are-together-on-the-road-for-the-first-time/",
-      "source": "Hydrogen Central",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "ITM Power announces the acquisition of Resato Hydrogen, approximately \u20ac3m",
-      "url": "https://hydrogen-central.com/itm-power-announces-the-acquisition-of-resato-hydrogen-approximately-e3m/",
-      "source": "Hydrogen Central",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Titanium-doped Pt\u2083Fe nanoalloys boost durable ultralow-platinum fuel cell cathodes",
-      "url": "https://hydrogen-central.com/titanium-doped-pt%e2%82%83fe-nanoalloys-boost-durable-ultralow-platinum-fuel-cell-cathodes/",
-      "source": "Hydrogen Central",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "CF Industries Holdings, Inc. Announces Agreement to Acquire Faustina Ammonia Production Facility from The Mosaic Company",
-      "url": "https://hydrogen-central.com/cf-industries-holdings-inc-announces-agreement-to-acquire-faustina-ammonia-production-facility-from-the-mosaic-company/",
-      "source": "Hydrogen Central",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "HyCoFlex Funded R&D project demonstrates 100% hydrogen-fired industrial cogeneration",
-      "url": "https://hydrogen-central.com/hycoflex-funded-rd-project-demonstrates-100-hydrogen-fired-industrial-cogeneration/",
-      "source": "Hydrogen Central",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "BP Launches Spain\u2019s Largest Green Hydrogen Plant With Iberdrola",
-      "url": "https://hydrogen-central.com/bp-launches-spains-largest-green-hydrogen-plant-with-iberdrola/",
-      "source": "Hydrogen Central",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Iberdrola scraps plans for \u20ac427 million green ammonia project in Portugal",
-      "url": "https://hydrogen-central.com/iberdrola-scraps-plans-for-e427-million-green-ammonia-project-in-portugal/",
-      "source": "Hydrogen Central",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Taking off with less weight: Fiber-composite bipolar plates for aerial mobility",
-      "url": "https://hydrogen-central.com/taking-off-with-less-weight-fiber-composite-bipolar-plates-for-aerial-mobility/",
-      "source": "Hydrogen Central",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "State backing needed to start building large-scale hydrogen storage against \u2018Dunkelflaute\u2019 \u2013 researchers",
-      "url": "https://hydrogen-central.com/state-backing-needed-to-start-building-large-scale-hydrogen-storage-against-dunkelflaute-researchers/",
-      "source": "Hydrogen Central",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "VTT is part of hydrogen and network research flagships \u2013 Research Council of Finland awards millions in funding",
-      "url": "https://hydrogen-central.com/vtt-is-part-of-hydrogen-and-network-research-flagships-research-council-of-finland-awards-millions-in-funding/",
-      "source": "Hydrogen Central",
-      "category": "Market",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Saudi Arabia\u2019s Industrial Security Takes a Major Step Towards Green Hydrogen and Ammonia Safety",
-      "url": "http://www.hydrogenfuelnews.com/saudi-arabia-s-industrial-security-takes-a-major-step-towards-green-hydrogen-and/8577194/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-11-30"
     }
   ]
 }
