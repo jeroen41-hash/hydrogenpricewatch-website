@@ -1,7 +1,21 @@
 {
   "status": "ok",
-  "updated": "2026-12-05T06:10:27Z",
+  "updated": "2026-12-06T06:10:06Z",
   "items": [
+    {
+      "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
+      "url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/",
+      "source": "pv magazine (hydrogen tag)",
+      "category": "Technology",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Hydrogen fuel cell news: Irizar shows second-generation coach in Lyon",
+      "url": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-irizar-shows-second-generation-coach-in-lyon/8577231/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-04"
+    },
     {
       "title": "A Suitcase-Sized Solution to Hydrogen Production",
       "url": "https://fuelcellsworks.com/2026/12/04/green-hydrogen/a-suitcase-sized-solution-to-hydrogen-production-e41069012",
@@ -70,6 +84,20 @@
       "url": "https://fuelcellsworks.com/2026/11/24/h2/desfa-launches-detailed-design-tender-for-1bn-h2dria-hydrogen-pipeline-from-agioi-theodoroi",
       "source": "Fuel Cells Works",
       "category": "Infrastructure",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "The Hydrogen Stream: HydrogenPro files for bankruptcy",
+      "url": "https://www.pv-magazine.com/2026/12/04/the-hydrogen-stream-hydrogenpro-files-for-bankruptcy/",
+      "source": "pv magazine (hydrogen tag)",
+      "category": "Technology",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Japanese office building shifts summer solar to winter with hydrogen",
+      "url": "https://www.pv-magazine.com/2026/12/04/japanese-office-building-shifts-summer-solar-to-winter-with-hydrogen/",
+      "source": "pv magazine (hydrogen tag)",
+      "category": "Technology",
       "date": "2026-12-04"
     },
     {
@@ -144,28 +172,28 @@
     },
     {
       "title": "Northern Germany\u2019s Salt Formations: The Future of Hydrogen Storage",
-      "url": "http://www.hydrogenfuelnews.com/northern-germany-s-salt-formations-the-future-of-hydrogen-storage/8577226/",
+      "url": "https://www.hydrogenfuelnews.com/northern-germany-s-salt-formations-the-future-of-hydrogen-storage/8577226/",
       "source": "Hydrogen Fuel News",
       "category": "Market",
       "date": "2026-12-04"
     },
     {
       "title": "Plug Power Faces Critical Milestones and Market Dynamics Amid Recent Developments",
-      "url": "http://www.hydrogenfuelnews.com/plug-power-faces-critical-milestones-and-market-dynamics-amid-recent-development/8577225/",
+      "url": "https://www.hydrogenfuelnews.com/plug-power-faces-critical-milestones-and-market-dynamics-amid-recent-development/8577225/",
       "source": "Hydrogen Fuel News",
       "category": "Market",
       "date": "2026-12-04"
     },
     {
       "title": "INNIO Advances Hydrogen Capacities at Jenbach with New Electrolyzer Facility",
-      "url": "http://www.hydrogenfuelnews.com/innio-advances-hydrogen-capacities-at-jenbach-with-new-electrolyzer-facility/8577223/",
+      "url": "https://www.hydrogenfuelnews.com/innio-advances-hydrogen-capacities-at-jenbach-with-new-electrolyzer-facility/8577223/",
       "source": "Hydrogen Fuel News",
       "category": "Market",
       "date": "2026-12-04"
     },
     {
       "title": "Cranfield Aerospace Solutions Steers Toward Hydrogen-Driven Unmanned Aircraft",
-      "url": "http://www.hydrogenfuelnews.com/cranfield-aerospace-solutions-steers-toward-hydrogen-driven-unmanned-aircraft/8577222/",
+      "url": "https://www.hydrogenfuelnews.com/cranfield-aerospace-solutions-steers-toward-hydrogen-driven-unmanned-aircraft/8577222/",
       "source": "Hydrogen Fuel News",
       "category": "Market",
       "date": "2026-12-04"
@@ -179,35 +207,7 @@
     },
     {
       "title": "Hydrogen Connection: Powering a Green Future in Andalusia",
-      "url": "http://www.hydrogenfuelnews.com/hydrogen-connection-powering-a-green-future-in-andalusia/8577217/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "PowerCell Sweden Secures Follow-On Contract for Hydrogen-Powered Cargo Vessels with LH2 Shipping",
-      "url": "http://www.hydrogenfuelnews.com/powercell-sweden-secures-follow-on-contract-for-hydrogen-powered-cargo-vessels-w/8577216/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Orica's Hunter Valley Hydrogen Hub: A Leap Forward in Industrial Decarbonization",
-      "url": "http://www.hydrogenfuelnews.com/orica-s-hunter-valley-hydrogen-hub-a-leap-forward-in-industrial-decarbonization/8577215/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "India's Green Hydrogen Initiatives: Targeting a 10% Shift in Refinery Hydrogen Supply",
-      "url": "http://www.hydrogenfuelnews.com/india-s-green-hydrogen-initiatives-targeting-a-10-shift-in-refinery-hydrogen-sup/8577214/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "SpaceX's Ambitious AI Data Center Project at Starbase: A Closer Look",
-      "url": "http://www.hydrogenfuelnews.com/spacex-s-ambitious-ai-data-center-project-at-starbase-a-closer-look/8577210/",
+      "url": "https://www.hydrogenfuelnews.com/hydrogen-connection-powering-a-green-future-in-andalusia/8577217/",
       "source": "Hydrogen Fuel News",
       "category": "Market",
       "date": "2026-12-03"
