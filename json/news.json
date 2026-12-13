@@ -1,7 +1,14 @@
 {
   "status": "ok",
-  "updated": "2026-12-12T06:10:08Z",
+  "updated": "2026-12-13T06:10:07Z",
   "items": [
+    {
+      "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+      "url": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
+      "source": "pv magazine (hydrogen tag)",
+      "category": "Technology",
+      "date": "2026-12-12"
+    },
     {
       "title": "Amogy Earns Korea Gas Safety Corporation Certification for Ammonia Cracking Module",
       "url": "https://fuelcellsworks.com/2026/12/11/clean-energy/amogy-earns-korea-gas-safety-corporation-certification-for-ammonia-cracking-module",
@@ -203,13 +210,6 @@
       "url": "https://www.pv-magazine.com/2026/12/04/japanese-office-building-shifts-summer-solar-to-winter-with-hydrogen/",
       "source": "pv magazine (hydrogen tag)",
       "category": "Technology",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Assignee/Trustee Sale of Intellectual Property, Hydrogen Technology Platform and Related Assets of Advanced Ionics, Inc.",
-      "url": "https://hydrogen-central.com/assignee-trustee-sale-of-intellectual-property-hydrogen-technology-platform-and-related-assets-of-advanced-ionics-inc/",
-      "source": "Hydrogen Central",
-      "category": "Market",
       "date": "2026-12-04"
     }
   ]
