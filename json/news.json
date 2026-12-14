@@ -1,12 +1,68 @@
 {
   "status": "ok",
-  "updated": "2026-12-13T06:10:07Z",
+  "updated": "2026-12-14T06:10:07Z",
   "items": [
+    {
+      "title": "Hydrogen fuel cell news: Daimler Truck ends GenH2 customer trials and sets up NextGenH2 small series",
+      "url": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-daimler-truck-ends-genh2-customer-trials-and-sets-up-nex/8577282/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Uruguay\u2019s hydrogen production talks with HIF Global move closer, but a deal is still not confirmed",
+      "url": "https://www.hydrogenfuelnews.com/uruguay-s-hydrogen-production-talks-with-hif-global-move-closer-but-a-deal-is-st/8577277/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Hydrogen news: GE Aerospace and Avio Aero complete simulated-altitude combustor relight test in Germany",
+      "url": "https://www.hydrogenfuelnews.com/hydrogen-news-ge-aerospace-and-avio-aero-complete-simulated-altitude-combustor-r/8577276/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Ivace+i commits \u20ac40 million to Valencian technology institutes, with hydrogen and digital industry among the priorities",
+      "url": "https://www.hydrogenfuelnews.com/ivace-i-commits-40-million-to-valencian-technology-institutes-with-hydrogen-and-/8577275/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "H2Haul hydrogen fuel cell trucks log 422,549 km, but the commercial case is still open",
+      "url": "https://www.hydrogenfuelnews.com/h2haul-hydrogen-fuel-cell-trucks-log-422-549-km-but-the-commercial-case-is-still/8577274/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-12"
+    },
     {
       "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
       "url": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
       "source": "pv magazine (hydrogen tag)",
       "category": "Technology",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "ABUAD Hydrogen Summit puts green hydrogen research and skills training in focus",
+      "url": "https://www.hydrogenfuelnews.com/abuad-hydrogen-summit-puts-green-hydrogen-research-and-skills-training-in-focus/8577273/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "South Africa and Japan deepen hydrogen news ties through SATREPS green ammonia research",
+      "url": "https://www.hydrogenfuelnews.com/south-africa-and-japan-deepen-hydrogen-news-ties-through-satreps-green-ammonia-r/8577272/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Hydrogen Fuel Cell News: Bloom Energy\u2019s Q3 Surge Highlights On-Site Power Opportunity",
+      "url": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-bloom-energy-s-q3-surge-highlights-on-site-power-opportu/8577270/",
+      "source": "Hydrogen Fuel News",
+      "category": "Market",
       "date": "2026-12-12"
     },
     {
@@ -87,39 +143,18 @@
       "date": "2026-12-11"
     },
     {
-      "title": "Hydrogen infrastructure under scrutiny after Rotterdam Maasvlakte pipeline fire",
-      "url": "https://www.hydrogenfuelnews.com/hydrogen-infrastructure-under-scrutiny-after-rotterdam-maasvlakte-pipeline-fire/8577258/",
+      "title": "Hydrogen infrastructure costs for Spanish ceramic plants put at \u20ac330,000 to \u20ac560,000 in ASCER-linked study",
+      "url": "https://www.hydrogenfuelnews.com/hydrogen-infrastructure-costs-for-spanish-ceramic-plants-put-at-330-000-to-560-0/8577264/",
       "source": "Hydrogen Fuel News",
       "category": "Market",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
-      "title": "Hydrogen news: Hyundai\u2019s NEXO sets a Guinness record in Japan",
-      "url": "https://www.hydrogenfuelnews.com/hydrogen-news-hyundai-s-nexo-sets-a-guinness-record-in-japan/8577254/",
+      "title": "Hydrogen news: Atlantica withdraws two IF25 green hydrogen projects as EU auction moves forward",
+      "url": "https://www.hydrogenfuelnews.com/hydrogen-news-atlantica-withdraws-two-if25-green-hydrogen-projects-as-eu-auction/8577263/",
       "source": "Hydrogen Fuel News",
       "category": "Market",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Equinix and Bloom Energy expand hydrogen fuel cell deployment across U.S. data centers",
-      "url": "https://www.hydrogenfuelnews.com/equinix-and-bloom-energy-expand-hydrogen-fuel-cell-deployment-across-u-s-data-ce/8577249/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Hydrogen news: Songyuan green hydrogen project and reported 77.74 million yuan incentive",
-      "url": "https://www.hydrogenfuelnews.com/hydrogen-news-songyuan-green-hydrogen-project-and-reported-77-74-million-yuan-in/8577248/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Hydrogen production research at Carnegie Mellon points to integrated seawater deionization",
-      "url": "https://www.hydrogenfuelnews.com/hydrogen-production-research-at-carnegie-mellon-points-to-integrated-seawater-de/8577247/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-08"
+      "date": "2026-12-11"
     },
     {
       "title": "Fraunhofer researchers advance PEM electrolyzers towards mass production",
@@ -133,13 +168,6 @@
       "url": "https://www.pv-magazine.com/2026/12/08/european-commission-opens-e500-million-hydrogen-auction/",
       "source": "pv magazine (hydrogen tag)",
       "category": "Technology",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Hydrogen Refueling in Guben Adds Depot-Based Support for Spree-Nei\u00dfe Fuel Cell Buses",
-      "url": "https://www.hydrogenfuelnews.com/hydrogen-refueling-in-guben-adds-depot-based-support-for-spree-nei-e-fuel-cell-b/8577246/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
       "date": "2026-12-08"
     },
     {
@@ -162,34 +190,6 @@
       "source": "Hydrogen Europe",
       "category": "Policy",
       "date": "2026-12-07"
-    },
-    {
-      "title": "Hydrogen fuel cell news: University of Bonn tests an EOX 175 tractor in a real farm setting",
-      "url": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-university-of-bonn-tests-an-eox-175-tractor-in-a-real-fa/8577245/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "EU RFNBO rules and RED IV uncertainty slow some green hydrogen investment",
-      "url": "https://www.hydrogenfuelnews.com/hydrogen-news-eu-rfnbo-rules-and-red-iv-uncertainty-slow-some-green-hydrogen-inv/8577244/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "News from Lower Silesia: PESA to develop hybrid passenger trains for mixed rail routes",
-      "url": "https://www.hydrogenfuelnews.com/hydrogen-news-from-lower-silesia-pesa-to-develop-hybrid-passenger-trains-for-mix/8577243/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Santa Cruz in Argentina pushes green hydrogen planning, but projects remain at development stage",
-      "url": "https://www.hydrogenfuelnews.com/santa-cruz-pushes-green-hydrogen-planning-but-projects-remain-at-development-sta/8577242/",
-      "source": "Hydrogen Fuel News",
-      "category": "Market",
-      "date": "2026-12-06"
     },
     {
       "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
