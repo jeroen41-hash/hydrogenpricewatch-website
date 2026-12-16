@@ -72,7 +72,7 @@ def build_chart(cegh):
     }
 
 
-def build_market(cegh, country_lcoh):
+def build_market(cegh, grid_lcoh):
     rows = [
         {
             "market": "Austria",
@@ -81,14 +81,14 @@ def build_market(cegh, country_lcoh):
             "price": "€" + str(cegh["ppa100"]["eur_per_kg"]) + "/kg",
         }
     ]
-    for country, vals in country_lcoh["countries"].items():
-        lo = min(v["eur_per_kg"] for v in vals)
-        hi = max(v["eur_per_kg"] for v in vals)
+    for country, vals in sorted(grid_lcoh["countries"].items(), key=lambda kv: kv[1]["eur_per_kg"]):
+        if country == "Austria":
+            continue
         rows.append({
             "market": country,
             "pathway": "green",
-            "source": "ACER CHEST — LCOH by electricity-price threshold",
-            "price": f"€{lo:.2f}–{hi:.2f}/kg",
+            "source": "ACER CHEST — LCOH via grid electricity",
+            "price": f"€{vals['eur_per_kg']:.2f}/kg",
         })
     return {
         "status": "ok",
@@ -97,14 +97,34 @@ def build_market(cegh, country_lcoh):
     }
 
 
+def build_trend(cost_trend):
+    order = ["SMR without CCS", "SMR with CCS", "Alcaline"]
+    technologies = []
+    for key in order:
+        t = cost_trend["technologies"].get(key)
+        if t:
+            technologies.append(t)
+    return {
+        "status": "ok",
+        "source": cost_trend["source"],
+        "source_url": cost_trend["source_url"],
+        "updated": cost_trend["updated"],
+        "unit": "€/kg",
+        "note": cost_trend["note"],
+        "technologies": technologies,
+    }
+
+
 def main():
     cegh = load("cegh_index.json")
     iea = load("iea_hydrogen_costs.json")
-    country_lcoh = load("acer_country_lcoh.json")
+    grid_lcoh = load("acer_grid_lcoh_countries.json")
+    cost_trend = load("acer_cost_trend.json")
     write("price_snapshot.json", build_snapshot(cegh, iea))
     write("price_history.json", build_chart(cegh))
-    write("market_prices.json", build_market(cegh, country_lcoh))
-    print("ok: wrote price_snapshot.json, price_history.json, market_prices.json")
+    write("market_prices.json", build_market(cegh, grid_lcoh))
+    write("cost_trend.json", build_trend(cost_trend))
+    print("ok: wrote price_snapshot.json, price_history.json, market_prices.json, cost_trend.json")
 
 
 if __name__ == "__main__":

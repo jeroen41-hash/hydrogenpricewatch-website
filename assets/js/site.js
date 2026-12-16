@@ -197,6 +197,27 @@
       '<p style="font-size:12px;color:var(--muted);margin-top:8px;">Baseline average RFNBO production cost: €'+prod.toFixed(2)+'/kg. Network tariffs only cover grid-connected delivery in these three countries — other transport methods (truck, pipeline, shipping) range €'+data.transport_cost_range.min.eur_per_kg.toFixed(2)+'–'+data.transport_cost_range.max.eur_per_kg.toFixed(2)+'/kg depending on distance and mode. Source: '+data.source+' · <a href="'+data.source_url+'" target="_blank" rel="noopener">data</a> · '+data.note+'</p>';
   }
 
+  function renderCostTrend(data){
+    var el = document.getElementById('cost-trend');
+    if(!el) return;
+    if(!data || data.status !== 'ok' || !data.technologies || !data.technologies.length){
+      el.innerHTML = '<p style="color:var(--muted);padding:16px 2px;">Trend data unavailable right now — run <code>scripts/acer_cost_trend_scraper.py</code> to refresh.</p>';
+      return;
+    }
+    var rows = data.technologies.map(function(t){
+      var change = t.change_eur_per_kg;
+      var sign = change > 0 ? '+' : '';
+      var color = change > 0 ? 'var(--series-grey)' : 'var(--series-aqua)';
+      return '<tr><td>'+t.label+'</td>' +
+        '<td class="num">€'+t.first.eur_per_kg.toFixed(2)+' ('+t.first.date+')</td>' +
+        '<td class="num">€'+t.latest.eur_per_kg.toFixed(2)+' ('+t.latest.date+')</td>' +
+        '<td class="num" style="color:'+color+';font-weight:600;">'+sign+change.toFixed(2)+'</td></tr>';
+    }).join('');
+    el.innerHTML =
+      '<div class="tablewrap"><table><thead><tr><th>Technology</th><th style="text-align:right;">First estimate</th><th style="text-align:right;">Latest estimate</th><th style="text-align:right;">Change (€/kg)</th></tr></thead><tbody>'+rows+'</tbody></table></div>' +
+      '<p style="font-size:12px;color:var(--muted);margin-top:8px;">'+data.note+' Source: '+data.source+' · <a href="'+data.source_url+'" target="_blank" rel="noopener">data</a>.</p>';
+  }
+
   window.HPW = {
     loadJSON: function(path){ return fetch(path).then(function(r){ return r.json(); }); },
     renderSnapshot: renderSnapshot,
@@ -205,6 +226,7 @@
     renderNews: renderNews,
     renderCeghIndex: renderCeghIndex,
     renderIeaCosts: renderIeaCosts,
-    renderDeliveredCost: renderDeliveredCost
+    renderDeliveredCost: renderDeliveredCost,
+    renderCostTrend: renderCostTrend
   };
 })();

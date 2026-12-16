@@ -36,7 +36,12 @@ dependency for what's currently a 4-page site.
   - dataitem 970 (`#datasetTable1534`) — example LCOH at 5 electricity-price thresholds for Germany and Spain → `json/acer_country_lcoh.json`. Real per-country numbers (not a single global range like the IEA data), shown as the Germany/Spain rows in the by-market table. Note: it's a *worked example* at specific thresholds, not each country's actual average cost — labeled as such.
   - dataitem 973 (`#datasetTable1536`) — average RFNBO production cost + network transport tariffs for Denmark/Germany/Netherlands + a broader transport-cost range → `json/acer_delivered_cost.json`. Shown on the home page as "What delivered green hydrogen costs."
   - Both scraped by `scripts/acer_lcoh_scraper.py`.
-  - ACER's own dataitem catalog/search page redirects to a CAS login (no public browsing) — only individual dataitem pages are public if you already know the ID. IDs 968–1000 were spot-checked; only 970, 972 (IEA), 973 are price/cost data (975/976 are capacity targets, not price).
+  - ACER's own dataitem catalog/search page redirects to a CAS login (no public browsing) — only individual dataitem pages are public if you already know the ID. IDs 968–1000 were spot-checked at the time; only 970, 972 (IEA), 973 looked like price/cost data (975/976 are capacity targets, not price).
+
+- **ACER CHEST, two more dataitems found on a deeper scan (2026-12-16)** — the earlier spot-check of 968–1000 missed a whole adjacent cluster (963–986) of real cost data from the same European Hydrogen Observatory LCOH calculator:
+  - dataitem 984 (`#datasetTable1546`) — LCOH via grid electricity, one consistent total per country across **all 27 EU Member States** (not just a Germany/Spain worked example) → `json/acer_grid_lcoh_countries.json`. Scraped by `scripts/acer_grid_lcoh_scraper.py`. This now **replaces** dataitem 970 as the source for the by-market table's non-Austria rows — 970's output still feeds the delivered-cost section, so `acer_lcoh_scraper.py` stays in the pipeline.
+  - dataitem 963 (`#datasetTable1528`) — a **daily time series since January 2024** of modelled cost by technology (alkaline electrolysis, SMR with/without CCS) → `json/acer_cost_trend.json`, summarised into `json/cost_trend.json`. Scraped by `scripts/acer_cost_trend_scraper.py`. This is the only genuine multi-year trend on the site; everything else is a single point-in-time benchmark. Shown on the home page as "Hydrogen price trend since 2024."
+  - Also found but not built (same cluster, lower priority given time spent): 981 (solar PV route by country), 983 (offshore wind route by country), 986 (willingness to pay for renewable hydrogen), 965/967 (cost-structure breakdowns for one country/technology rather than comparative data). Worth revisiting if more by-pathway comparison is wanted later.
 
 - **Other sources researched and ruled out**: China's SMM "Hydrogen Price Index" has real numbers but an explicit no-copying notice plus a partial paywall. Japan/Korea have no free hydrogen $/kg index (Argus/Platts price ammonia, not hydrogen, subscription-only). EU Hydrogen Bank and UK HAR auction clearing prices are real €/£-per-kg numbers but one-off events — good news-feed material, not a continuous price series; not built yet. IRENA's hydrogen-cost pages return HTTP 403 (bot-protected). "Clean Hydrogen Observatory" (chobservatory.eu) doesn't resolve — wrong/outdated domain, correct URL not found.
 
@@ -52,15 +57,21 @@ hand-written placeholder numbers:
 - **Grey/blue** snapshot cards = IEA's 2024 cost benchmark range (real
   published figures, but not a live price — only changes with a new
   Global Hydrogen Review edition).
-- **By-market table** lists Austria (CEGH), plus Germany and Spain
-  (ACER CHEST dataitem 970, added 2026-11-08) — the fabricated
-  China/US/India/Netherlands/Germany/Australia placeholder rows were
-  removed rather than left as fake numbers. More rows get added as
-  HYCLICX/HYDRIX access is secured.
+- **By-market table** lists Austria (CEGH, live) plus **all 27 EU Member
+  States** (ACER CHEST dataitem 984, grid-electricity LCOH, added
+  2026-12-16 — supersedes the Germany/Spain-only dataitem 970 rows from
+  2026-11-08). The fabricated China/US/India/Netherlands/Germany/
+  Australia placeholder rows from the original draft were removed rather
+  than left as fake numbers. More rows get added as HYCLICX/HYDRIX access
+  is secured.
+- **Cost trend table** (new, 2026-12-16) — ACER CHEST dataitem 963, a daily
+  series since January 2024 for grey/blue/green proxies, summarised to
+  first/latest value and change per technology.
 
-Run this script after `price_scraper.py`, `iea_cost_scraper.py`, and
-`acer_lcoh_scraper.py` (it reads their output). None of HYCLICX / HYDRIX
-can be pulled automatically yet (see `sources.html`).
+Run this script after `price_scraper.py`, `iea_cost_scraper.py`,
+`acer_lcoh_scraper.py`, `acer_grid_lcoh_scraper.py`, and
+`acer_cost_trend_scraper.py` (it reads all of their output). None of
+HYCLICX / HYDRIX can be pulled automatically yet (see `sources.html`).
 
 ## Manual steps before this can go live
 
@@ -93,8 +104,10 @@ does `git pull` → runs all four scripts in order → `git add -A && commit
 10 7 * * * ~/hydrogenpricewatch-website/run_scrapers.sh >> ~/hydrogenpricewatch-website/cron.log 2>&1
 ```
 
-`run_scrapers.sh` was updated 2026-11-08 to also run `acer_lcoh_scraper.py`
-(before `build_homepage_data.py`, which now depends on its output too).
+`run_scrapers.sh` was updated 2026-11-08 to also run `acer_lcoh_scraper.py`,
+and again 2026-12-16 to run `acer_grid_lcoh_scraper.py` and
+`acer_cost_trend_scraper.py` too (all before `build_homepage_data.py`,
+which now depends on their output as well).
 
 One daily run covers all sources: CEGH updates its page daily, news is
 obviously daily, and the IEA/ACER benchmarks only change per report
@@ -108,8 +121,10 @@ cd "/media/jeroen/work/16_Claude/hydrogenpricewatch"   # or ~/hydrogenpricewatch
 ./venv/bin/python3 scripts/price_scraper.py
 ./venv/bin/python3 scripts/iea_cost_scraper.py
 ./venv/bin/python3 scripts/acer_lcoh_scraper.py
+./venv/bin/python3 scripts/acer_grid_lcoh_scraper.py
+./venv/bin/python3 scripts/acer_cost_trend_scraper.py
 ./venv/bin/python3 scripts/build_homepage_data.py
 ```
 
-`build_homepage_data.py` must run last — it reads the output of the two
-scrapers above and regenerates the snapshot/chart/market-table JSON.
+`build_homepage_data.py` must run last — it reads the output of the
+scrapers above and regenerates the snapshot/chart/market-table/trend JSON.

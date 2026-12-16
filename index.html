@@ -56,7 +56,7 @@
       "name": "What is the hydrogen price trend right now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The forward curve above shows where the market expects Austrian green hydrogen prices to move through 2029, based on CEGH's live forward quotes. Because green hydrogen cost is driven by electricity, gas, and carbon prices, its trend moves with those markets rather than following a hydrogen-specific cycle of its own."
+        "text": "Since January 2024, ACER's modelled estimates show green hydrogen (alkaline electrolysis) getting more expensive, up from about EUR 6.00/kg to around EUR 7.40/kg, while grey and blue hydrogen have edged slightly cheaper over the same period. Separately, CEGH's forward curve shows where the market expects Austrian green hydrogen prices to move through 2029."
       }
     },
     {
@@ -128,6 +128,16 @@
   </div>
 </section>
 
+<section id="cost-trend-section">
+  <div class="section-head">
+    <div>
+      <h2>Hydrogen price trend since 2024</h2>
+      <p>Daily modelled cost estimates for grey, blue, and green hydrogen production, tracked since January 2024 — the only multi-year trend on this site.</p>
+    </div>
+  </div>
+  <div id="cost-trend"></div>
+</section>
+
 <section id="iea">
   <div class="section-head">
     <div>
@@ -190,7 +200,7 @@
   <p>Grey hydrogen, made from unabated natural gas reforming, is cheapest. Blue hydrogen adds carbon capture to that process, pushing the price up. Green hydrogen, made by electrolysis powered by renewable electricity, is currently the most expensive of the three &mdash; which is why it's also the only one with a real live price feed (CEGH) rather than a periodic cost benchmark.</p>
 
   <h3>What is the hydrogen price trend right now?</h3>
-  <p>The forward curve above shows where the market expects Austrian green hydrogen prices to move through 2029, based on CEGH's live forward quotes. Because green hydrogen cost is driven by electricity, gas, and carbon prices, its trend moves with those markets rather than following a hydrogen-specific cycle of its own.</p>
+  <p>Since January 2024, ACER's modelled estimates show green hydrogen (alkaline electrolysis) getting more expensive, up from about &euro;6.00/kg to around &euro;7.40/kg, while grey and blue hydrogen have edged slightly cheaper over the same period &mdash; see the trend table above. Separately, CEGH's forward curve shows where the market expects Austrian green hydrogen prices to move through 2029.</p>
 
   <h3>Is there a live hydrogen spot price?</h3>
   <p>Yes, for green hydrogen: CEGH's GreenHydrogen Index publishes a real, continuously updated Austrian spot price, which this site tracks directly. Most other hydrogen markets and pathways don't have a comparable live feed yet, so they're shown here as periodic published benchmarks instead.</p>
@@ -212,7 +222,8 @@
     HPW.loadJSON('/json/news.json'),
     HPW.loadJSON('/json/cegh_index.json'),
     HPW.loadJSON('/json/iea_hydrogen_costs.json'),
-    HPW.loadJSON('/json/acer_delivered_cost.json')
+    HPW.loadJSON('/json/acer_delivered_cost.json'),
+    HPW.loadJSON('/json/cost_trend.json')
   ]).then(function(results){
     HPW.renderSnapshot(results[0]);
     HPW.renderChart(results[1]);
@@ -221,6 +232,7 @@
     HPW.renderCeghIndex(results[4]);
     HPW.renderIeaCosts(results[5]);
     HPW.renderDeliveredCost(results[6]);
+    HPW.renderCostTrend(results[7]);
   });
 </script>
 </body>

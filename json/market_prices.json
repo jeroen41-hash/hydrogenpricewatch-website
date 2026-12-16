@@ -9,16 +9,160 @@
       "price": "\u20ac6.64/kg"
     },
     {
-      "market": "Germany",
+      "market": "Finland",
       "pathway": "green",
-      "source": "ACER CHEST \u2014 LCOH by electricity-price threshold",
-      "price": "\u20ac7.00\u20138.60/kg"
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac4.40/kg"
+    },
+    {
+      "market": "Sweden",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac4.50/kg"
     },
     {
       "market": "Spain",
       "pathway": "green",
-      "source": "ACER CHEST \u2014 LCOH by electricity-price threshold",
-      "price": "\u20ac5.30\u20136.00/kg"
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac4.90/kg"
+    },
+    {
+      "market": "Portugal",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac5.10/kg"
+    },
+    {
+      "market": "France",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac5.30/kg"
+    },
+    {
+      "market": "Belgium",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac5.80/kg"
+    },
+    {
+      "market": "Latvia",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac6.00/kg"
+    },
+    {
+      "market": "Luxembourg",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac6.10/kg"
+    },
+    {
+      "market": "Denmark",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac6.40/kg"
+    },
+    {
+      "market": "Slovenia",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac6.70/kg"
+    },
+    {
+      "market": "Estonia",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac6.90/kg"
+    },
+    {
+      "market": "Lithuania",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac7.10/kg"
+    },
+    {
+      "market": "Croatia",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac7.10/kg"
+    },
+    {
+      "market": "Netherlands",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac7.10/kg"
+    },
+    {
+      "market": "Greece",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac7.20/kg"
+    },
+    {
+      "market": "Bulgaria",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac7.40/kg"
+    },
+    {
+      "market": "Slovakia",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac7.60/kg"
+    },
+    {
+      "market": "Germany",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac7.70/kg"
+    },
+    {
+      "market": "Romania",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac7.80/kg"
+    },
+    {
+      "market": "Hungary",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac8.00/kg"
+    },
+    {
+      "market": "Ireland",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac8.20/kg"
+    },
+    {
+      "market": "Poland",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac8.20/kg"
+    },
+    {
+      "market": "Czechia",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac8.30/kg"
+    },
+    {
+      "market": "Italy",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac8.70/kg"
+    },
+    {
+      "market": "Malta",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac8.90/kg"
+    },
+    {
+      "market": "Cyprus",
+      "pathway": "green",
+      "source": "ACER CHEST \u2014 LCOH via grid electricity",
+      "price": "\u20ac13.10/kg"
     }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "status": "ok",
+  "source": "ACER CHEST \u2014 evolution of hydrogen production cost estimates by technology",
+  "source_url": "https://aegis.acer.europa.eu/chest/dataitems/963/view",
+  "updated": "2026-12-16T10:33:04Z",
+  "unit": "\u20ac/kg",
+  "note": "Modelled daily cost estimates, not live market prices. Technologies are used here as proxies for green (alkaline electrolysis), blue (SMR+CCS) and grey (unabated SMR) hydrogen.",
+  "technologies": [
+    {
+      "label": "Grey (unabated SMR)",
+      "first": {
+        "date": "02/01/2024",
+        "eur_per_kg": 2.0,
+        "eur_per_mwh": 58.6
+      },
+      "latest": {
+        "date": "16/10/2025",
+        "eur_per_kg": 1.9,
+        "eur_per_mwh": 57.2
+      },
+      "change_eur_per_kg": -0.1,
+      "num_points": 455
+    },
+    {
+      "label": "Blue (SMR + CCS)",
+      "first": {
+        "date": "02/01/2024",
+        "eur_per_kg": 2.7,
+        "eur_per_mwh": 79.9
+      },
+      "latest": {
+        "date": "14/08/2025",
+        "eur_per_kg": 2.4,
+        "eur_per_mwh": 72.8
+      },
+      "change_eur_per_kg": -0.3,
+      "num_points": 411
+    },
+    {
+      "label": "Green (alkaline electrolysis)",
+      "first": {
+        "date": "02/01/2024",
+        "eur_per_kg": 6.0,
+        "eur_per_mwh": 181.0
+      },
+      "latest": {
+        "date": "16/10/2025",
+        "eur_per_kg": 7.4,
+        "eur_per_mwh": 222.5
+      },
+      "change_eur_per_kg": 1.4,
+      "num_points": 455
+    }
+  ]
+}

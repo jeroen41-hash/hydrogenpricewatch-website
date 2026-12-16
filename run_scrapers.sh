@@ -8,6 +8,8 @@ $VENV scripts/news_scraper.py
 $VENV scripts/price_scraper.py
 $VENV scripts/iea_cost_scraper.py
 $VENV scripts/acer_lcoh_scraper.py
+$VENV scripts/acer_grid_lcoh_scraper.py
+$VENV scripts/acer_cost_trend_scraper.py
 $VENV scripts/build_homepage_data.py
 
 if ! git diff --quiet; then

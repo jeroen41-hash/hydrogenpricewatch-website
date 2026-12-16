@@ -1,0 +1,118 @@
+{
+  "status": "ok",
+  "source": "ACER CHEST \u2014 LCOH via grid electricity, by EU Member State (European Hydrogen Observatory calculator)",
+  "source_url": "https://aegis.acer.europa.eu/chest/dataitems/984/view",
+  "updated": "2026-12-16T10:33:02Z",
+  "unit": "EUR/kg (and EUR/MWh)",
+  "note": "Electrolyser LCOH assuming grid-average electricity, modelled per country. Not a live price \u2014 a periodic cost estimate.",
+  "countries": {
+    "Finland": {
+      "eur_per_kg": 4.4,
+      "eur_per_mwh": 132.4
+    },
+    "Sweden": {
+      "eur_per_kg": 4.5,
+      "eur_per_mwh": 135.1
+    },
+    "Spain": {
+      "eur_per_kg": 4.9,
+      "eur_per_mwh": 147.4
+    },
+    "Portugal": {
+      "eur_per_kg": 5.1,
+      "eur_per_mwh": 153.2
+    },
+    "France": {
+      "eur_per_kg": 5.3,
+      "eur_per_mwh": 160.4
+    },
+    "Belgium": {
+      "eur_per_kg": 5.8,
+      "eur_per_mwh": 173.0
+    },
+    "Latvia": {
+      "eur_per_kg": 6.0,
+      "eur_per_mwh": 180.8
+    },
+    "Luxembourg": {
+      "eur_per_kg": 6.1,
+      "eur_per_mwh": 183.8
+    },
+    "Denmark": {
+      "eur_per_kg": 6.4,
+      "eur_per_mwh": 192.5
+    },
+    "Slovenia": {
+      "eur_per_kg": 6.7,
+      "eur_per_mwh": 200.6
+    },
+    "Estonia": {
+      "eur_per_kg": 6.9,
+      "eur_per_mwh": 205.7
+    },
+    "Lithuania": {
+      "eur_per_kg": 7.1,
+      "eur_per_mwh": 212.3
+    },
+    "Croatia": {
+      "eur_per_kg": 7.1,
+      "eur_per_mwh": 213.2
+    },
+    "Netherlands": {
+      "eur_per_kg": 7.1,
+      "eur_per_mwh": 214.4
+    },
+    "Greece": {
+      "eur_per_kg": 7.2,
+      "eur_per_mwh": 215.0
+    },
+    "Austria": {
+      "eur_per_kg": 7.3,
+      "eur_per_mwh": 217.7
+    },
+    "Bulgaria": {
+      "eur_per_kg": 7.4,
+      "eur_per_mwh": 222.2
+    },
+    "Slovakia": {
+      "eur_per_kg": 7.6,
+      "eur_per_mwh": 229.1
+    },
+    "Germany": {
+      "eur_per_kg": 7.7,
+      "eur_per_mwh": 231.8
+    },
+    "Romania": {
+      "eur_per_kg": 7.8,
+      "eur_per_mwh": 233.3
+    },
+    "Hungary": {
+      "eur_per_kg": 8.0,
+      "eur_per_mwh": 241.1
+    },
+    "Ireland": {
+      "eur_per_kg": 8.2,
+      "eur_per_mwh": 245.0
+    },
+    "Poland": {
+      "eur_per_kg": 8.2,
+      "eur_per_mwh": 245.6
+    },
+    "Czechia": {
+      "eur_per_kg": 8.3,
+      "eur_per_mwh": 249.5
+    },
+    "Italy": {
+      "eur_per_kg": 8.7,
+      "eur_per_mwh": 262.2
+    },
+    "Malta": {
+      "eur_per_kg": 8.9,
+      "eur_per_mwh": 267.6
+    },
+    "Cyprus": {
+      "eur_per_kg": 13.1,
+      "eur_per_mwh": 391.9
+    }
+  }
+}
