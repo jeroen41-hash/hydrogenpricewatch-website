@@ -2,7 +2,7 @@
   "status": "ok",
   "source": "ACER CHEST \u2014 evolution of hydrogen production cost estimates by technology",
   "source_url": "https://aegis.acer.europa.eu/chest/dataitems/963/view",
-  "updated": "2026-12-19T06:10:18Z",
+  "updated": "2026-12-20T06:10:18Z",
   "unit": "EUR/kg (and EUR/MWh)",
   "note": "Modelled daily cost estimates, not live market prices. Technologies are used here as proxies for green (alkaline electrolysis), blue (SMR+CCS) and grey (unabated SMR) hydrogen.",
   "technologies": {
