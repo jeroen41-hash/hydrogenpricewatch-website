@@ -1,82 +1,82 @@
 {
   "status": "ok",
-  "updated": "2026-12-22T06:10:07Z",
+  "updated": "2026-12-23T06:10:08Z",
   "items": [
+    {
+      "title": "CRRC Sifang\u2019s Hydrogen Train Clears 59 Tests, Hits 176 Km/H With 825 Passengers",
+      "url": "https://fuelcellsworks.com/2026/12/20/fuel-cells/crrc-sifang-s-hydrogen-train-clears-59-tests-hits-176-km-h-with-825-passengers",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "EU Drafts Rules to Count Natural Hydrogen, Ease Nuclear-Powered Hydrogen and Rework Blue and Turquoise Rules",
+      "url": "https://fuelcellsworks.com/2026/12/22/h2/eu-drafts-rules-to-count-natural-hydrogen-ease-nuclear-powered-hydrogen-and-rework-blue-and-turquoise-rules",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Hyundai Launches 1,130Km Elec City Low-Floor Hydrogen Regional Bus in South Korea",
+      "url": "https://fuelcellsworks.com/2026/12/22/fuel-cells/hyundai-launches-1-130km-elec-city-low-floor-hydrogen-regional-bus-in-south-korea",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Dutch Farm Hydrogen Pilot Targets 50 Installations After Five-Site Trial",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/dutch-farmers-launch-five-site-hydrogen-storage-trial-with-conditional-plan-to-scale-to-50",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Hydrogen Pioneers Choose Washington for New R&D Facility",
+      "url": "https://fuelcellsworks.com/2026/12/22/electrolyzer/hydrogen-pioneers-choose-washington-for-new-r-and-d-facility",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Czech Coal Region to Use Spanish Land-Mapping Tool to Identify Green Hydrogen Sites",
+      "url": "https://fuelcellsworks.com/2026/12/22/clean-energy/czech-coal-region-to-use-spanish-land-mapping-tool-to-identify-green-hydrogen-sites",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "U.S. Senator Alex Padilla Statement on Hydrogen Hub Ruling",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/u-s-senator-alex-padilla-statement-on-hydrogen-hub-ruling",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "AKTOR Buys 50% of Greek LNG Project with Hydrogen-Ready Pipeline",
+      "url": "https://fuelcellsworks.com/2026/12/22/h2/aktor-buys-50-percent-of-greek-lng-project-with-hydrogen-ready-pipeline",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "SunHydrogen Brings All 16 Hydrogen Panels Into Operation at Austin Pilot Plant",
+      "url": "https://fuelcellsworks.com/2026/12/22/clean-energy/sunhydrogen-brings-all-16-hydrogen-panels-into-operation-at-austin-pilot-plant",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Oman Launches 4,304Km\u00b2 Natural Hydrogen Exploration Round for Three Concession Areas",
+      "url": "https://fuelcellsworks.com/2026/12/21/green-hydrogen/oman-launches-4-304km-natural-hydrogen-exploration-round-for-three-concession-areas",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-22"
+    },
     {
       "title": "Linde\u2019s $11 Billion Project Backlog Is Real \u2014 But It Is Not a Verified Hydrogen Backlog",
       "url": "https://www.hydrogenfuelnews.com/linde-s-11-billion-project-backlog-is-real-but-it-is-not-a-verified-hydrogen-bac/8577345/",
       "source": "Hydrogen Fuel News",
       "category": "Market",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Portland Road-Tests a Hydrogen Semi as City Weighs Fuel Cells for Its Fleet",
-      "url": "https://fuelcellsworks.com/2026/12/19/fuel-cells/portland-road-tests-a-hydrogen-semi-as-city-weighs-fuel-cells-for-its-fleet",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Hamburg\u2019s New Port Power Hydrogen Ready Plant Sends First District Heat Into the City Grid",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/hamburg-s-new-port-power-hydrogen-ready-plant-sends-first-district-heat-into-the-city-grid",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Toyota Explores Expandable Hydrogen Storage Technology in New Patent",
-      "url": "https://fuelcellsworks.com/2026/12/14/h2/toyota-explores-expandable-hydrogen-storage-technology-in-new-patent",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Solar Foods Secures 50MW Grid Deal for Hydrogen-Based Protein Plant",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/solar-foods-secures-50mw-grid-deal-for-hydrogen-based-protein-plant",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Fuel Cell and Hydrogen News Highlights From China: Dec. 14-Dec. 18, 2026",
-      "url": "https://fuelcellsworks.com/2026/12/19/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-14-dec-18-2026",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Green Hydrogen From New Zealand Powers a Construction Site in Singapore",
-      "url": "https://fuelcellsworks.com/2026/12/21/electrolyzer/green-hydrogen-from-new-zealand-powers-a-construction-site-in-singapore",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "US Judge Orders Trump Administration to Restore Funding for California\u2019s $1.2Bn Hydrogen Hub",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/us-judge-orders-trump-administration-to-restore-funding-for-california-s-1-2bn-hydrogen-hub",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Yeoncheon Rail Line to Get Hydrogen Trains in 2028, With a \u20a99 Billion Fuelling Station Under Way",
-      "url": "https://fuelcellsworks.com/2026/12/19/fuel-cells/idle-yeoncheon-rail-line-to-get-hydrogen-trains-in-2028-with-a-9-billion-fuelling-station-under-way",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "GH2 to Prioritise Fertilisers, Steel and Shipping Fuels Under New 2030 Strategy",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/gh2-to-prioritise-fertilisers-steel-and-shipping-fuels-under-new-2030-strategy",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Canada\u2019s Ayrton Energy Secures $3.46M Federal Grant to Scale up Liquid Hydrogen Storage Technology",
-      "url": "https://fuelcellsworks.com/2026/12/17/h2/canada-s-ayrton-energy-secures-3-46m-federal-grant-to-scale-up-liquid-hydrogen-storage-technology",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
       "date": "2026-12-21"
     },
     {
