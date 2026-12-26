@@ -2,7 +2,7 @@
   "status": "ok",
   "source": "ACER CHEST \u2014 LCOH via grid electricity, by EU Member State (European Hydrogen Observatory calculator)",
   "source_url": "https://aegis.acer.europa.eu/chest/dataitems/984/view",
-  "updated": "2026-12-25T06:10:15Z",
+  "updated": "2026-12-26T06:10:12Z",
   "unit": "EUR/kg (and EUR/MWh)",
   "note": "Electrolyser LCOH assuming grid-average electricity, modelled per country. Not a live price \u2014 a periodic cost estimate.",
   "countries": {
