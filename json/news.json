@@ -1,7 +1,77 @@
 {
   "status": "ok",
-  "updated": "2026-12-28T06:10:08Z",
+  "updated": "2026-12-29T06:10:08Z",
   "items": [
+    {
+      "title": "China Hydrogen and Fuel Cell News | Weekly Roundup, 20\u201326 December 2026",
+      "url": "https://fuelcellsworks.com/2026/12/27/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-20-dec-26-2026",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Finding the 'Right Note' To Store More Hydrogen",
+      "url": "https://fuelcellsworks.com/2026/12/28/h2/finding-the-right-note-to-store-more-hydrogen",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Northern, SEFE, GASCADE and Copenhagen Energy Islands Form the Bornholm Hydrogen Alliance to Explore a Hydrogen Value Chain From Bornholm to Germany",
+      "url": "https://fuelcellsworks.com/2026/12/26/h2/northern-sefe-gascade-and-copenhagen-energy-islands-form-the-bornholm-hydrogen-alliance-to-explore-a-hydrogen-value-chain-from-bornholm-to-germany",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "China Energy Establishes $52M Hydrogen Subsidiary in Inner Mongolia",
+      "url": "https://fuelcellsworks.com/2026/12/28/h2/china-energy-establishes-52m-hydrogen-subsidiary-in-inner-mongolia",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Japan\u2019s AIST Develops Hydrogen Storage Alloy Resistant to CO\u2082 Contamination",
+      "url": "https://fuelcellsworks.com/2026/12/28/h2/japan-s-aist-develops-hydrogen-storage-alloy-resistant-to-co-contamination",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Clean Hydrogen Partnership Awards Celebrate Innovation, Outreach and Leadership",
+      "url": "https://fuelcellsworks.com/2026/12/26/h2/clean-hydrogen-partnership-awards-celebrate-innovation-outreach-and-leadership",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Greece\u2019s DESFA Targets 2028 Opening of \u20ac321M Hydrogen-Ready Gas Pipeline",
+      "url": "https://fuelcellsworks.com/2026/12/26/h2/greece-s-desfa-targets-2028-opening-of-321m-hydrogen-ready-gas-pipeline",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Aurelia to Trial Onboard Hydrogen Production From Ammonia and Methanol",
+      "url": "https://fuelcellsworks.com/2026/12/28/fuel-cells/aurelia-to-trial-onboard-hydrogen-production-from-ammonia-and-methanol",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "EU Moves Closer to PFAS Ban as Exemptions for Electrolysers and Fuel Cells Remain Unresolved",
+      "url": "https://fuelcellsworks.com/2026/12/26/electrolyzer/eu-moves-closer-to-pfas-ban-as-exemptions-for-electrolysers-and-fuel-cells-remain-unresolved",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "India\u2019s Hydrogen Transport Trials Expand to 70 Buses and Trucks Across 21 Routes",
+      "url": "https://fuelcellsworks.com/2026/12/26/fuel-cells/india-s-hydrogen-transport-trials-expand-to-70-buses-and-trucks-across-21-routes",
+      "source": "Fuel Cells Works",
+      "category": "Infrastructure",
+      "date": "2026-12-28"
+    },
     {
       "title": "Bloom Energy\u2019s Fremont plant expansion could lift capacity toward 5 GW",
       "url": "https://www.hydrogenfuelnews.com/hydrogen-fuel-cell-news-bloom-energy-s-fremont-plant-expansion-could-lift-capaci/8577375/",
@@ -57,76 +127,6 @@
       "source": "Hydrogen Fuel News",
       "category": "Market",
       "date": "2026-12-25"
-    },
-    {
-      "title": "Korean Researchers Develop Titanium Nitride Coating that Speeds up Hydrogen Absorption From Impure Gas by Nearly 100-Fold",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/korean-researchers-develop-titanium-nitride-coating-that-speeds-up-hydrogen-absorption-from-impure-gas-by-nearly-100-fold",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "5 Million Euro Funding for Hydrogen-Powered Special Vehicles in Schleswig-Holstein",
-      "url": "https://fuelcellsworks.com/2026/12/22/green-investment/5-million-euro-funding-for-hydrogen-powered-special-vehicles-in-schleswig-holstein",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Pulsenics Completes Stack Quality Rollout at Europe\u2019s Largest SOEC Manufacturing Facility",
-      "url": "https://fuelcellsworks.com/2026/12/09/electrolyzer/pulsenics-completes-stack-quality-rollout-at-europe-s-largest-soec-manufacturing-facility",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Hydrogen Train Christened \"Burghausen\"",
-      "url": "https://fuelcellsworks.com/2026/12/23/fuel-cells/hydrogen-train-christened-burghausen",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Ruhr University Bochum Develops Autonomous System to Speed Hydrogen Catalyst Discovery",
-      "url": "https://fuelcellsworks.com/2026/12/03/h2/ruhr-university-bochum-develops-autonomous-system-to-speed-hydrogen-catalyst-discovery",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Stadler\u2019s First Hydrogen Trains for Italy\u2019s Calabria Enter Testing Ahead of Regional Deployment",
-      "url": "https://fuelcellsworks.com/2026/12/24/fuel-cells/stadler-s-first-hydrogen-trains-for-italy-s-calabria-enter-testing-ahead-of-regional-deployment",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Turning Waste Materials Into Hydrogen: Fraunhofer IST and Fraunhofer UMSICHT Continues to Develop Membrane Technologies",
-      "url": "https://fuelcellsworks.com/2026/12/16/h2/turning-waste-materials-into-hydrogen-fraunhofer-ist-and-fraunhofer-umsicht-continues-to-develop-membrane-technologies",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Spain Opens New Consultation on 130MW Jaul\u00f3n Green Hydrogen Project",
-      "url": "https://fuelcellsworks.com/2026/12/24/green-hydrogen/spain-opens-new-consultation-on-130mw-jaulon-green-hydrogen-project",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Dutch Project to Store Renewable Energy as Hydrogen and E-Methane",
-      "url": "https://fuelcellsworks.com/2026/12/23/h2/dutch-project-to-store-renewable-energy-as-hydrogen-and-e-methane",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "EnergyPathways Says UK Hydrogen-to-Power Plan Gives MESH a Third Route to Subsidy",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/energypathways-says-uk-hydrogen-to-power-plan-gives-mesh-a-third-route-to-subsidy",
-      "source": "Fuel Cells Works",
-      "category": "Infrastructure",
-      "date": "2026-12-24"
     },
     {
       "title": "Next Hydrogen and IEPS map out Brooks Newell electrolyzer project in Alberta",
